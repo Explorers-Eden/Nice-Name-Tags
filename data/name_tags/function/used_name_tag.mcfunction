@@ -3,9 +3,6 @@ advancement revoke @s only name_tags:used_name_tag
 execute as @e[distance=..32] at @s if predicate name_tags:entity/silence_entity run function name_tags:silent/apply
 execute as @e[distance=..32] at @s if predicate name_tags:entity/unsilence_entity run function name_tags:silent/remove
 
-execute as @e[distance=..32] at @s if predicate name_tags:entity/age_lock run function name_tags:baby/apply
-execute as @e[distance=..32] at @s if predicate name_tags:entity/remove_age_lock run function name_tags:baby/remove
-
 execute as @e[distance=..32] at @s if predicate name_tags:entity/no_entity_collision run function name_tags:no_collision/apply
 execute as @e[distance=..32] at @s if predicate name_tags:entity/entity_collision run function name_tags:no_collision/remove
 

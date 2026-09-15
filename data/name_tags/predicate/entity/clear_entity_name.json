@@ -1,79 +1,77 @@
-[
-  {
-    "condition": "minecraft:any_of",
-    "terms": [
-      {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-          "components": {
-            "minecraft:custom_name": "ClearName"
-          }
-        }
-      },
-      {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-          "components": {
-            "minecraft:custom_name": "clearname"
-          }
-        }
-      },
-      {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-          "components": {
-            "minecraft:custom_name": "Clear Name"
-          }
-        }
-      },
-      {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-          "components": {
-            "minecraft:custom_name": "clear name"
-          }
-        }
-      },
-      {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-          "components": {
-            "minecraft:custom_name": "RemoveName"
-          }
-        }
-      },
-      {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-          "components": {
-            "minecraft:custom_name": "removename"
-          }
-        }
-      },
-      {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-          "components": {
-            "minecraft:custom_name": "Remove Name"
-          }
-        }
-      },
-      {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-          "components": {
-            "minecraft:custom_name": "remove name"
-          }
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "components": {
+          "minecraft:custom_name": "ClearName"
         }
       }
-    ]
-  }
-]
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "components": {
+          "minecraft:custom_name": "clearname"
+        }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "components": {
+          "minecraft:custom_name": "Clear Name"
+        }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "components": {
+          "minecraft:custom_name": "clear name"
+        }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "components": {
+          "minecraft:custom_name": "RemoveName"
+        }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "components": {
+          "minecraft:custom_name": "removename"
+        }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "components": {
+          "minecraft:custom_name": "Remove Name"
+        }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "components": {
+          "minecraft:custom_name": "remove name"
+        }
+      }
+    }
+  ]
+}

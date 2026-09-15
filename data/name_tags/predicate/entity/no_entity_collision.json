@@ -1,43 +1,41 @@
-[
-  {
-    "condition": "minecraft:any_of",
-    "terms": [
-      {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-          "components": {
-            "minecraft:custom_name": "No Collision"
-          }
-        }
-      },
-      {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-          "components": {
-            "minecraft:custom_name": "no collision"
-          }
-        }
-      },
-      {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-          "components": {
-            "minecraft:custom_name": "NoCollision"
-          }
-        }
-      },
-      {
-        "condition": "minecraft:entity_properties",
-        "entity": "this",
-        "predicate": {
-          "components": {
-            "minecraft:custom_name": "nocollision"
-          }
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "components": {
+          "minecraft:custom_name": "No Collision"
         }
       }
-    ]
-  }
-]
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "components": {
+          "minecraft:custom_name": "no collision"
+        }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "components": {
+          "minecraft:custom_name": "NoCollision"
+        }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "components": {
+          "minecraft:custom_name": "nocollision"
+        }
+      }
+    }
+  ]
+}

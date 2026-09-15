@@ -1,0 +1,42 @@
+{
+  "parent": "eden:adventure/nice_name_tags",
+  "display": {
+    "icon": {
+      "id": "minecraft:snowball"
+    },
+    "title": {
+      "translate": "advancement.eden.adventure.nice_name_tags.cold_feet.title",
+      "fallback": "Cold Feet"
+    },
+    "description": {
+      "translate": "advancement.eden.adventure.nice_name_tags.cold_feet.description",
+      "fallback": "Stop a Piglin, Piglin Brute, or Hoglin from zombifying with a name tag."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "no_zombie": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "minecraft:entity_type": "#eden:cold_feet_targets"
+              }
+            },
+            "name_tags:entity/entity_cannot_zombify"
+          ]
+        }
+      }
+    }
+  }
+}

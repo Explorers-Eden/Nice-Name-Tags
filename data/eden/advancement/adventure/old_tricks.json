@@ -1,0 +1,88 @@
+{
+  "parent": "eden:adventure/nice_name_tags",
+  "display": {
+    "icon": {
+      "id": "minecraft:sheep_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.eden.adventure.nice_name_tags.old_tricks.title",
+      "fallback": "Old Tricks"
+    },
+    "description": {
+      "translate": "advancement.eden.adventure.nice_name_tags.old_tricks.description",
+      "fallback": "Rename mobs with the classic vanilla tricks: jeb_ on a Sheep, Dinnerbone or Grumm on any mob, and Toast on a Rabbit."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "jeb": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:sheep",
+            "components": {
+              "minecraft:custom_name": "jeb_"
+            }
+          }
+        }
+      }
+    },
+    "upside_down": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": {
+          "type": "minecraft:any_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "components": {
+                  "minecraft:custom_name": "Dinnerbone"
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "components": {
+                  "minecraft:custom_name": "Grumm"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "toast": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:rabbit",
+            "components": {
+              "minecraft:custom_name": "Toast"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "parent": "eden:adventure/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:name_tag"
+    },
+    "title": {
+      "translate": "advancement.eden.adventure.nice_name_tags.chapter.title",
+      "fallback": "Magic Words"
+    },
+    "description": {
+      "translate": "advancement.eden.adventure.nice_name_tags.chapter.description",
+      "fallback": "Use a name tag magic word on an entity for the first time."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "silence": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/silence_entity"
+      }
+    },
+    "unsilence": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/unsilence_entity"
+      }
+    },
+    "no_collision": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/no_entity_collision"
+      }
+    },
+    "collision": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/entity_collision"
+      }
+    },
+    "on_fire": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/visual_fire"
+      }
+    },
+    "no_fire": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/no_visual_fire"
+      }
+    },
+    "no_zombie": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/entity_cannot_zombify"
+      }
+    },
+    "can_zombie": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/entity_can_zombify"
+      }
+    },
+    "clear_name": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/clear_entity_name"
+      }
+    },
+    "clear_all": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/clear_entity_modifications"
+      }
+    },
+    "villager_desert": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_desert"
+      }
+    },
+    "villager_jungle": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_jungle"
+      }
+    },
+    "villager_plains": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_plains"
+      }
+    },
+    "villager_savanna": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_savanna"
+      }
+    },
+    "villager_snow": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_snow"
+      }
+    },
+    "villager_swamp": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_swamp"
+      }
+    },
+    "villager_taiga": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_taiga"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "silence",
+      "unsilence",
+      "no_collision",
+      "collision",
+      "on_fire",
+      "no_fire",
+      "no_zombie",
+      "can_zombie",
+      "clear_name",
+      "clear_all",
+      "villager_desert",
+      "villager_jungle",
+      "villager_plains",
+      "villager_savanna",
+      "villager_snow",
+      "villager_swamp",
+      "villager_taiga"
+    ]
+  ]
+}

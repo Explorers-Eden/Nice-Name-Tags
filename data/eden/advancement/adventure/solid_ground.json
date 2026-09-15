@@ -1,0 +1,30 @@
+{
+  "parent": "eden:adventure/ghost_mode",
+  "display": {
+    "icon": {
+      "id": "minecraft:stone"
+    },
+    "title": {
+      "translate": "advancement.eden.adventure.nice_name_tags.solid_ground.title",
+      "fallback": "Solid Ground"
+    },
+    "description": {
+      "translate": "advancement.eden.adventure.nice_name_tags.solid_ground.description",
+      "fallback": "Turn an entity's collision back on with a name tag."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "collision": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/entity_collision"
+      }
+    }
+  }
+}

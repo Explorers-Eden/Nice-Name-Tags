@@ -1,0 +1,84 @@
+{
+  "parent": "eden:adventure/nice_name_tags",
+  "display": {
+    "icon": {
+      "id": "minecraft:villager_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.eden.adventure.nice_name_tags.identity_crisis.title",
+      "fallback": "Identity Crisis"
+    },
+    "description": {
+      "translate": "advancement.eden.adventure.nice_name_tags.identity_crisis.description",
+      "fallback": "Turn a villager through all 7 biome variants using name tags."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "desert": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_desert"
+      }
+    },
+    "jungle": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_jungle"
+      }
+    },
+    "plains": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_plains"
+      }
+    },
+    "savanna": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_savanna"
+      }
+    },
+    "snow": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_snow"
+      }
+    },
+    "swamp": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_swamp"
+      }
+    },
+    "taiga": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        },
+        "entity": "name_tags:entity/change_villager_type/to_taiga"
+      }
+    }
+  }
+}
